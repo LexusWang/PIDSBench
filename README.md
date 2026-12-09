@@ -2,26 +2,31 @@
 
 **Towards Solid Ground for Evaluating Provenance-based Intrusion Detection**
 
-Paper: [arXiv link — TBD]
+Paper: [arXiv:2612.12181](https://arxiv.org/abs/2612.12181)
 
 PIDSBench is a framework for building benchmarks for provenance-based intrusion detection systems (PIDSs). An LLM computer-use agent operates Windows virtual machines as a simulated user, while existing attack-emulation tools run attack chains against the same machines. Every scenario is recorded, so it can be replayed, modified, and annotated with layered ground truth.
 
 This repository will also host the layered ground truth we built for the DARPA Engagement 3 datasets, and our implementations of the TW-EDP and TTPDP metrics.
 
-> **Status: release in progress.** The paper describes the artifacts below. We are preparing them for public release and will publish them here step by step. Expected completion: [TBD]. Watch this repository to be notified.
+> **Status: release in progress.** We publish the artifacts of the paper step by step. Released so far: the data and logs of the 12 runs used in the paper ([data release 1](https://github.com/LexusWang/PIDSBench/releases/tag/data-v1)). Watch this repository to be notified of the next releases.
 
-## What will be released
+## Data release 1
 
-| Artifact | Contents |
-|---|---|
-| Framework | Benign Activity Simulator (computer-use agent, personas, schedules), Orchestrator (timelines, pause and resume), collection and parsing pipeline |
-| PIDSBench datasets | Raw ETW events, parsed provenance graphs, and the conversion to the PIDSMaker (OpTC) input format, for every scenario below |
-| Ground truth, PIDSBench | Layered labels (L0–L3), logical time of attack entities, and ATT&CK techniques for every attack |
-| Ground truth, DARPA E3 | Layered labels, logical time, and ATT&CK techniques for CADETS, THEIA, and CLEARSCOPE |
-| Metrics | TW-EDP and TTPDP, alongside ADP and AUPRC |
-| Analysis | Category lookup table and benign-diversity statistics used in the paper |
+[Download from the `data-v1` release.](https://github.com/LexusWang/PIDSBench/releases/tag/data-v1) It contains one archive per run for the 12 runs used in the paper (4 benign training days and 8 attack days, about 190 MB compressed and 1.8 GB uncompressed). Each archive holds the raw ETW events, the parsed provenance graph, its conversion to the PIDSMaker (OpTC) input format, the layered ground truth (attack days), and the logs of the benign agent and the attacks. `DATA_README.md` in the release describes the layout, formats, redaction, and known limitations; `metadata.tar.gz` holds the file list and the SHA-256 checksums of all files.
 
-Large data files will be archived on Zenodo; the DOI will be added here.
+## Released and planned artifacts
+
+| Artifact | Contents | Status |
+|---|---|---|
+| PIDSBench datasets | Raw ETW events, parsed provenance graphs, and the conversion to the PIDSMaker (OpTC) input format, for every scenario below | Released (data-v1) |
+| Ground truth, PIDSBench | Layered labels (L0–L3), logical time of attack entities, and ATT&CK techniques for every attack | Released (data-v1) |
+| Run configurations | Run settings, timelines, personas, and schedules | Planned |
+| Framework | Benign Activity Simulator (computer-use agent, personas, schedules), Orchestrator (timelines, pause and resume), collection and parsing pipeline | Planned |
+| Ground truth, DARPA E3 | Layered labels, logical time, and ATT&CK techniques for CADETS, THEIA, and CLEARSCOPE | Planned |
+| Metrics | TW-EDP and TTPDP, alongside ADP and AUPRC | Planned |
+| Analysis | Category lookup table and benign-diversity statistics used in the paper | Planned |
+
+We also plan to archive the data on Zenodo; the DOI will be added here.
 
 ## Scenarios
 
@@ -49,7 +54,8 @@ Attack chains:
 - **Attack network.** To keep the attacks isolated, the attacker machine (C2 and download servers) is on a host-only network. The victim therefore contacts a private subnet that never appears in its benign activity; a rule that flags connections to a previously unseen private subnet detects every A1 attack.
 - **Operating system.** The Office, Dev, and Admin personas run on Windows Server 2022, not on a workstation edition of Windows.
 - **Removable drives.** The collector does not record writes to removable drives, so the exfiltration step of the collection attacks leaves no trace.
-- **Format conversion.** Converting ETW events to the PIDSMaker (OpTC) format loses information; for example, file reads and image loads both become READ events. We release the raw events and the mapping table so that other conversions are possible.
+- **Format conversion.** Converting ETW events to the PIDSMaker (OpTC) format loses information; for example, file reads and image loads both become READ events. We release the raw events so that other conversions are possible, and will release the mapping table with the code.
+- **Redaction.** In the raw and parsed ETW events, the domain of the host institution in a few automatic DNS queries is replaced by `example.edu` (see `DATA_README.md`).
 - **Attack processes are conspicuous.** Almost no attack process has a process neighborhood that also occurs in the benign training data, including those of the stealthy variant A1.2.
 
 ## Reproducing the detector results
@@ -70,9 +76,9 @@ The benign activity is generated by an agent from general knowledge of user beha
 ```bibtex
 @misc{pidsbench2026,
   title         = {{PIDSBench}: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection},
-  author        = {[TBD]},
+  author        = {Wang, Lingzhi},
   year          = {2026},
-  eprint        = {[TBD]},
+  eprint        = {2612.12181},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CR}
 }
@@ -80,7 +86,8 @@ The benign activity is generated by an agent from general knowledge of user beha
 
 ## License
 
-[TBD]
+- Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Code: [TBD]
 
 ## Contact
 
