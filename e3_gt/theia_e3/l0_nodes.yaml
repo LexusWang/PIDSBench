@@ -1,0 +1,1044 @@
+# L0 nodes of THEIA_E3 (layered ground truth; see README.md).
+#
+# node_uuid            DARPA CDM uuid; with node_type, the node's identity
+# index_id             PIDSMaker node id; valid only for the database version given in README.md
+# node_type            P (process) | F (file) | N (netflow)
+# attacks              attack ids (README.md lists them with their report sections)
+# compromise_time      ns since the epoch (CDM timestamp, UTC); 0 = malicious from first appearance
+# compromise_time_iso  the same time in ISO 8601 UTC; null when compromise_time is 0
+# content              process command (or path) | file path | "src->dst" netflow addresses; may be empty
+# evidence             free text: why this node is an attack node. Page numbers (p.N) are the page
+#                      labels printed in the report. Other numbers that identify nodes are index_ids.
+
+- node_uuid: 80370C6E-2D96-8D2B-B0CB-500000000040
+  index_id: 17081
+  node_type: N
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->141.43.176.203
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: 141.43.176.203:80 shellcode_server
+    Report:
+    p.21: "[eth0:899] 141.43.176.203:80 -> 128.55.12.167:8019 THEIA shellcode_server"
+    p.20: "1244 www.gatech.edu loaderDrakon browser ext"
+    Data (EDT): 12:44:41, received by pass_mgr process 216244 (200 RECVFROM)
+- node_uuid: 80370C6E-4396-8D2B-B0CB-500000000040
+  index_id: 17139
+  node_type: N
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->141.43.176.203
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: 141.43.176.203:80 shellcode_server
+    Report:
+    p.21: "[eth0:899] 141.43.176.203:80 -> 128.55.12.167:8019 THEIA shellcode_server"
+    p.20: "1244 www.gatech.edu loaderDrakon browser ext"
+    p.20: "1250 www.gatech.edu drakon browser ext"
+    Data (EDT): 12:50:18, received by pass_mgr process 216308 (218 RECVFROM)
+- node_uuid: 80370C6E-39C2-9299-4497-500000000040
+  index_id: 17140
+  node_type: N
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->146.153.68.151
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: 146.153.68.151:80 loaderDrakon
+    Report:
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): 12:50:18 – 13:10:44, gtcache 216310 / 216312
+- node_uuid: 80370C6E-D2AA-9534-C617-500000000040
+  index_id: 17974
+  node_type: N
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->149.52.198.23
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: 149.52.198.23:80 micro
+    Report:
+    p.21: "[eth0:950] 149.52.198.23:80 -> ... THEIA micro"
+    p.21: "1317 elevate /var/log/mail 149.52.198.23"
+    p.21: "1317 c2 connection"
+    Data (EDT): 13:17:04 – 13:26:21, process mail (216933)
+- node_uuid: 80370C6E-1795-D04B-7503-500000000040
+  index_id: 72136
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:42:54, Firefox 281884 (cmd firefox http://www.nasa.ng/)
+- node_uuid: 80370C6E-1895-D04B-7503-500000000040
+  index_id: 72140
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:42:54, Firefox 281884 (cmd firefox http://www.nasa.ng/)
+- node_uuid: 80370C6E-1995-D04B-7503-500000000040
+  index_id: 72142
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:42:54, Firefox 281884 (cmd firefox http://www.nasa.ng/)
+- node_uuid: 80370C6E-36C6-D04B-7502-500000000040
+  index_id: 72277
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.2
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.2:80 www.foo1.com
+    Report:
+    p.38: "The results were sent back to www.foo1.com, address 208.75.117.2:80"
+    Data (EDT): 13:44:36, sent by Firefox 281884
+- node_uuid: 80370C6E-6395-D04B-7503-500000000040
+  index_id: 72282
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:44:55, Firefox 281954
+- node_uuid: 80370C6E-6495-D04B-7503-500000000040
+  index_id: 72284
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:44:55, Firefox 281954
+- node_uuid: 80370C6E-6595-D04B-7503-500000000040
+  index_id: 72285
+  node_type: N
+  attacks: [Phishing_Email_Link_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->208.75.117.3
+  evidence: |
+    Phishing_Email_Link_0410 (report §4.6)
+    Indicator: 208.75.117.3:80 www.nasa.ng
+    Report:
+    p.37: "a link to a website hosted at www.nasa.ng, address 208.75.117.3:80"
+    p.38: "13:42 THEIA open email"
+    Data (EDT): 13:44:55, Firefox 281954
+- node_uuid: 80370C6E-67A4-3D82-45E8-500000000040
+  index_id: 73039
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->61.130.69.232
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 61.130.69.232:80 shellcode_server (allstate)
+    Report:
+    p.9: "[eth0:891] 61.130.69.232:80 -> ... shellcode_server (www.allstate.com)"
+    p.9: "firefox: connection to 61.130.69.232:80 (firefox crash?)"
+    Data (EDT): 14:25:32, received by Firefox main 282349 (7 RECVFROM)
+- node_uuid: 80370C6E-4C81-8D2B-B0CB-500000000040
+  index_id: 73088
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->141.43.176.203
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 141.43.176.203:80 shellcode_server
+    Report:
+    p.9: "[eth0:899] 141.43.176.203:80 -> 128.55.12.167:8019 shellcode_server (www.gatech.edu)"
+    p.8: "14:31 www.gatech.edu"
+    Data (EDT): 14:31:22, received by Firefox main 282484 (223 RECVFROM)
+- node_uuid: 80370C6E-42AD-9299-4497-500000000040
+  index_id: 73089
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->146.153.68.151
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 146.153.68.151:80 loaderDrakon
+    Report:
+    p.9: "[eth0:897] 146.153.68.151:80 -> ... loaderDrakon.linux.x64"
+    p.9: "firefox: connection to 146.153.68.151:80"
+    Data (EDT): 14:31:22 – 14:35:56, Firefox thread 282560 and its children
+- node_uuid: 80370C6E-AAB0-A174-5848-500000000040
+  index_id: 73241
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->161.116.88.72
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 161.116.88.72:80 drakon
+    Report:
+    p.9: "[eth0:896] 161.116.88.72:80 -> ... drakon.linux.x64"
+    p.9: "L4>putfile ./deploy/archive/drakon.linux.x64_161.116.88.72 clean"
+    Data (EDT): 14:35:30 – 14:44:27, process clean (282590)
+- node_uuid: 80370C6E-8581-8D2B-B0CB-500000000040
+  index_id: 73611
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->141.43.176.203
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 141.43.176.203:80 shellcode_server
+    Report:
+    p.9: "[eth0:899] 141.43.176.203:80 -> 128.55.12.167:8019 shellcode_server (www.gatech.edu)"
+    p.8: "14:31 www.gatech.edu"
+    p.9: "14:55 re-exploit gatech.edu"
+    Data (EDT): 14:54:16, received by Firefox main 284406 (219 RECVFROM)
+- node_uuid: 80370C6E-7BAD-9299-4497-500000000040
+  index_id: 73612
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->146.153.68.151
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 146.153.68.151:80 loaderDrakon
+    Report:
+    p.9: "[eth0:897] 146.153.68.151:80 -> ... loaderDrakon.linux.x64"
+    p.9: "firefox: connection to 146.153.68.151:80"
+    Data (EDT): 14:54:16 – 14:56:49, Firefox thread 284473 and its children
+- node_uuid: 80370C6E-64B2-A174-5848-500000000040
+  index_id: 74539
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->161.116.88.72
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 161.116.88.72:80 drakon
+    Report:
+    p.9: "[eth0:896] 161.116.88.72:80 -> ... drakon.linux.x64"
+    p.9: "L4>putfile ./deploy/archive/drakon.linux.x64_161.116.88.72 clean"
+    p.9: "profile: connection to 161.116.88.72:80"
+    Data (EDT): 04-10 14:56:39 – 04-12 13:26:36, process profile (284530)
+- node_uuid: 80370C6E-02ED-0795-C628-500000000040
+  index_id: 129871
+  node_type: N
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.110->7.149.198.40
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: 7.149.198.40:80 netrecon
+    Report:
+    p.9: "[eth0:908] 7.149.198.40:80 -> ... netrecon (www.gatech.edu)"
+    p.9: "L2>nrtcp 7.149.198.40 80"
+    Data (EDT): 04-11 13:46:02, sent by a child of profile (372585)
+- node_uuid: B33501B6-0200-0000-0000-000000000020
+  index_id: 216308
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 1523551818787753350
+  compromise_time_iso: '2018-04-12T16:50:18.787753350Z'
+  content: /usr/bin/firefox
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: pass_mgr process exploited through the extension (recorded as firefox)
+    Report:
+    p.20: "exploiting the target via the malicious pass manager browser extension in Firefox 54.0.1"
+    p.20: "writing the drakon implant executable to disk on the target upon exploiting the browser extension"
+    p.20: "1250 www.gatech.edu drakon browser ext"
+    Data (EDT): cloned by Firefox 216191, executes pass_mgr at 12:50:18.788 (compromise_time); the only receiver of the shellcode server at 12:50:18.827; writes the gtcache file in the same second; its child 216309 executes /bin/sh, from which the gtcache process descends
+
+    Note: Identified by hand. A process cloned by Firefox that executes pass_mgr, the native program of the malicious browser extension; THEIA does not update names on exec, so it is recorded as firefox.
+- node_uuid: B53501B6-0200-0000-0000-000000000020
+  index_id: 216310
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /bin/sh -c ./gtcache &>/dev/null &
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: gtcache (recorded as /bin/sh -c ./gtcache &>/dev/null &)
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    Data (EDT): executes the gtcache file at 12:50:18; active until 13:10:42
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: B63501B6-0200-0000-0000-000000000020
+  index_id: 216311
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /bin/sh -c ./gtcache &>/dev/null &
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: gtcache (same cmd)
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    Data (EDT): one second at 12:50:18
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: B73501B6-0200-0000-0000-000000000020
+  index_id: 216312
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): 12:50:18 – 13:10:44, receives from loaderDrakon
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: BC353DB6-0200-0000-0000-000000000020
+  index_id: 216317
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: BD353EB6-0200-0000-0000-000000000020
+  index_id: 216318
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C1357AB6-0200-0000-0000-000000000020
+  index_id: 216322
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C2357BB6-0200-0000-0000-000000000020
+  index_id: 216323
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C6359FB6-0200-0000-0000-000000000020
+  index_id: 216327
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C735BAB6-0200-0000-0000-000000000020
+  index_id: 216328
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C835BAB6-0200-0000-0000-000000000020
+  index_id: 216329
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C935BBB6-0200-0000-0000-000000000020
+  index_id: 216330
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: CA35BBB6-0200-0000-0000-000000000020
+  index_id: 216331
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: F135CDB7-0200-0000-0000-000000000020
+  index_id: 216372
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: F235D6B7-0200-0000-0000-000000000020
+  index_id: 216373
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: F335D6B7-0200-0000-0000-000000000020
+  index_id: 216374
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 01368CB8-0200-0000-0000-000000000020
+  index_id: 216388
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 033690B8-0200-0000-0000-000000000020
+  index_id: 216390
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 043694B8-0200-0000-0000-000000000020
+  index_id: 216391
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 3536B9B8-0200-0000-0000-000000000020
+  index_id: 216440
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 3F36C5B8-0200-0000-0000-000000000020
+  index_id: 216450
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 4036C6B8-0200-0000-0000-000000000020
+  index_id: 216451
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 5336F2B8-0200-0000-0000-000000000020
+  index_id: 216470
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 55361BB9-0200-0000-0000-000000000020
+  index_id: 216472
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 56361CB9-0200-0000-0000-000000000020
+  index_id: 216473
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 7737F1B9-0200-0000-0000-000000000020
+  index_id: 216759
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 7837F1B9-0200-0000-0000-000000000020
+  index_id: 216760
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 8F3745BA-0200-0000-0000-000000000020
+  index_id: 216783
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 903745BA-0200-0000-0000-000000000020
+  index_id: 216784
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 9F376ABA-0200-0000-0000-000000000020
+  index_id: 216799
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: A1377EBA-0200-0000-0000-000000000020
+  index_id: 216801
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C337B3BA-0200-0000-0000-000000000020
+  index_id: 216833
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: C437B3BA-0200-0000-0000-000000000020
+  index_id: 216834
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: CA37B9BA-0200-0000-0000-000000000020
+  index_id: 216840
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: CB37BFBA-0200-0000-0000-000000000020
+  index_id: 216841
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: CD37C5BA-0200-0000-0000-000000000020
+  index_id: 216843
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: CE37C9BA-0200-0000-0000-000000000020
+  index_id: 216844
+  node_type: P
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: ./gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: ./gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.22: "gtcache: connection to 146.153.68.151"
+    Data (EDT): each lives within one second, 12:51:18 – 13:10:42; all are CLONE children of 216310
+
+    Note: gtcache is the name the attacker gave the dropped drakon implant, so every process instance carrying it is labeled. THEIA records the main gtcache process under the program it was cloned from (/bin/dash), but its command line contains gtcache.
+- node_uuid: 06187E2A-0000-0000-0000-000000000020
+  index_id: 282484
+  node_type: P
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 1523385082947049147
+  compromise_time_iso: '2018-04-10T18:31:22.947049147Z'
+  content: fluxbox
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: exploited Firefox, first exploit (recorded as fluxbox)
+    Report:
+    p.7: "the drakon implant running in memory in the Firefox process"
+    p.8: "14:31 www.gatech.edu"
+    p.8: "14:31 Shell from THEIA"
+    Data (EDT): executes firefox at 14:30:31; the only receiver of the shellcode server at 14:31:22.947 (compromise_time); clones the drakon thread 282560 at 14:31:22.984
+
+    Note: Identified by hand. THEIA keeps a subject's name from the moment it is cloned, so the exploited Firefox main process is recorded as fluxbox and no name matches it. It is the only process that receives from the shellcode server in the reported minute, and it clones the thread that connects to loaderDrakon within 40 ms. compromise_time is the first shellcode packet, so its threads and children cloned before the exploit are not labeled.
+- node_uuid: 7F1FD92F-0000-0000-0000-000000000020
+  index_id: 284406
+  node_type: P
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 1523386456615151400
+  compromise_time_iso: '2018-04-10T18:54:16.615151400Z'
+  content: fluxbox
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: exploited Firefox, second exploit (recorded as fluxbox)
+    Report:
+    p.8: "The attacker gained access once again when Firefox browsed to www.gatech.edu"
+    p.9: "14:55 re-exploit gatech.edu"
+    Data (EDT): executes firefox at 14:53:22; the only receiver of the shellcode server at 14:54:16.615 (compromise_time); clones the drakon thread 284473 at 14:54:16.639
+
+    Note: Identified by hand. THEIA keeps a subject's name from the moment it is cloned, so the exploited Firefox main process is recorded as fluxbox and no name matches it. It is the only process that receives from the shellcode server in the reported minute, and it clones the thread that connects to loaderDrakon within 40 ms. compromise_time is the first shellcode packet, so its threads and children cloned before the exploit are not labeled.
+- node_uuid: 0100D00F-0A01-2800-0000-00006A2F0F27
+  index_id: 511272
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /etc/firefox/native-messaging-hosts/pass_mgr
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /etc/firefox/native-messaging-hosts/pass_mgr
+    Report:
+    p.1: "backdoor, the browser extension, Drakon APT, micro APT" (attacker capabilities)
+    p.20: "the malicious pass manager browser extension"
+    p.18: "We tested the browser extension with a small test shellcode"
+    Data (EDT): the only file node named pass_mgr; never written, only executed: 10 processes cloned by Firefox run it, 12:40:02 – 12:50:18
+
+    Note: Not named in the report. pass_mgr is the native program of the browser extension that the report calls malicious: it is the only file with this name, sits in Firefox's native-messaging-hosts directory, and is only ever executed (by 10 processes cloned by Firefox). Labeled by the annotator's decision (2026-10-08).
+- node_uuid: 0100D00F-B700-2800-0000-00002BDE0334
+  index_id: 512168
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /etc/firefox/native-messaging-hosts/gtcache
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /etc/firefox/native-messaging-hosts/gtcache
+    Report:
+    p.21: "3.11.5 Interactions: gtcache (Drakon APT)"
+    p.20: "1250 www.gatech.edu drakon browser ext"
+    Data (EDT): the only file node named gtcache; written by pass_mgr process 216308 at 12:50:18 and executed by 216310 in the same second
+- node_uuid: 0100D00F-A84B-1E00-0000-000049134A16
+  index_id: 512304
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /var/log/wdev
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /var/log/wdev
+    Report:
+    p.21: "1257 L3: cp /var/log/xdev wdev"
+    p.21: "1257 inject /var/log/wdev 1226 (missed connect out)"
+    Data (EDT): written by profile child 216368 at 12:57:22; opened by gtcache 216374 at 12:58:07
+- node_uuid: 0100D00F-A60F-2400-0000-0000A43DD030
+  index_id: 512410
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/memtrace.so
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /tmp/memtrace.so
+    Report:
+    p.21: "1303 putfile /tmp/memtrace.so"
+    p.21: "L3>putfile ./deploy/archive/libdrakon.linux.x64.so_5.214.163.155 memtrace.so"
+    Data (EDT): written by gtcache 216470 at 13:02:51
+- node_uuid: 0100D00F-A84B-1E00-0000-00008C1CB31C
+  index_id: 513608
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /var/log/mail
+  evidence: |
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /var/log/mail
+    Report:
+    p.21: "1317 putfile /var/log/mail (micro)"
+    p.21: "L2>elevate /var/log/mail"
+    p.21: "1326 rm mail"
+    Data (EDT): written by profile child 216927 at 13:16:49; executed by 216933 at 13:17:04; unlinked at 13:26:30
+- node_uuid: 0100D00F-2B25-2E00-0000-00002AB88E25
+  index_id: 528690
+  node_type: F
+  attacks: [Phishing_Email_Executable_0413]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /home/admin/Documents/tcexec
+  evidence: |
+    Phishing_Email_Executable_0413 (report §4.8)
+    Indicator: /home/admin/Documents/tcexec
+    Report:
+    p.39: "13:50 from bob to everyone tcexec (malicious executable)"
+    p.39: "14:04 manual download tcexec to desktop"
+    p.40: "tcexec file downloaded to disk from e-mail"
+    Data (EDT): the only file node named tcexec; opened once by 228692 at 14:05:42; never executed in the data
+
+    Note: The report says the file went to the desktop; the data path is Documents. The report also says the run failed (p.39: "14:04 failed missing library"); no tcexec process exists in the data.
+- node_uuid: 0100D00F-44C5-0600-0000-00006E15B00E
+  index_id: 652280
+  node_type: F
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /home/admin/clean
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: /home/admin/clean
+    Report:
+    p.8: "14:35 putfile clean"
+    p.8: "14:35 elevate clean"
+    Data (EDT): written by Firefox thread 282584 at 14:35:17; executed by 282590 at 14:35:30
+- node_uuid: 0100D00F-5EC5-0600-0000-0000697C471C
+  index_id: 658171
+  node_type: F
+  attacks: [Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /home/admin/profile
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: /home/admin/profile
+    Report:
+    p.9: "14:55 putfile profile"
+    p.9: "L1>elevate /home/admin/profile"
+    Data (EDT): written by Firefox thread 284526 at 14:56:32; executed by 284530 at 14:56:39
+- node_uuid: 0100D00F-1D12-1E00-0000-00009F8F0C12
+  index_id: 658599
+  node_type: F
+  attacks: [Browser_Extension_Drakon_Dropper_0412, Firefox_Backdoor_Drakon_0410]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /var/log/xdev
+  evidence: |
+    Firefox_Backdoor_Drakon_0410 (report §3.3)
+    Indicator: /var/log/xdev
+    Report:
+    p.9: "putfile /var/log/xdev"
+    p.9: "L2>putfile ./deploy/archive/libdrakon.linux.x64.so_5.214.163.155 xdev"
+    Data (EDT): written by a child of profile (284573) at 14:58:29; also an anchor of the 04-12 attack
+
+    Browser_Extension_Drakon_Dropper_0412 (report §3.11)
+    Indicator: /var/log/xdev
+    Report:
+    p.21: "1253 inject /var/log/xdev 1226 (missed connect out)"
+    p.21: "L2>cp xdev wdev"
+    Data (EDT): read by profile child 216368 at 12:57:22; unlinked by gtcache 216390 at 13:01:13 ("L3>rm xdev (failed)") and by profile child 216394 at 13:01:27 ("L2>rm xdev")

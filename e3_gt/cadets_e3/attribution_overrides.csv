@@ -1,0 +1,2 @@
+node_uuid,index_id,node_type,attack_added,evidence
+48289024-3E7E-11E8-A5CB-3FA3753A265A,355357,P,Nginx_Backdoor_13,"XIM implant (L1, from 04-12) reused on 04-13 through its C2 connection left open (netflow 141183, active until 04-13 13:06Z); report §3.14 event log: '09:04 reconnect to open connection', '09:06 quit'"

@@ -1,0 +1,473 @@
+# L0 nodes of CADETS_E3 (layered ground truth; see README.md).
+#
+# node_uuid            DARPA CDM uuid; with node_type, the node's identity
+# index_id             PIDSMaker node id; valid only for the database version given in README.md
+# node_type            P (process) | F (file) | N (netflow)
+# attacks              attack ids (README.md lists them with their report sections)
+# compromise_time      ns since the epoch (CDM timestamp, UTC); 0 = malicious from first appearance
+# compromise_time_iso  the same time in ISO 8601 UTC; null when compromise_time is 0
+# content              process command (or path) | file path | "src->dst" netflow addresses; may be empty
+# evidence             free text: why this node is an attack node. Page numbers (p.N) are the page
+#                      labels printed in the report. Other numbers that identify nodes are index_ids.
+
+- node_uuid: FFF277E0-39AD-11E8-BF66-D9AA8AFF4A69
+  index_id: 26254
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->81.49.200.166
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 81.49.200.166
+    Report:
+    p.4: "[eth0:800] 81.49.200.166:80 -> 128.55.12.167:8000 http_post"
+    p.4: "exploit: connection on port 80 from 81.49.200.166"
+- node_uuid: FFF2AE35-39AD-11E8-BF66-D9AA8AFF4A69
+  index_id: 26255
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->78.205.235.65
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 78.205.235.65
+    Report:
+    p.4: "[eth0:801] 78.205.235.65:80 -> 128.55.12.167:8001 shellcode_server"
+    p.4: "nginx: connection to 78.205.235.65:80"
+- node_uuid: 60040266-39AE-11E8-BF66-D9AA8AFF4A69
+  index_id: 26277
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->81.49.200.166
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 81.49.200.166
+    Report:
+    p.4: "[eth0:800] 81.49.200.166:80 -> 128.55.12.167:8000 http_post"
+    p.4: "exploit: connection on port 80 from 81.49.200.166"
+- node_uuid: 600448BD-39AE-11E8-BF66-D9AA8AFF4A69
+  index_id: 26278
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->78.205.235.65
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 78.205.235.65
+    Report:
+    p.4: "[eth0:801] 78.205.235.65:80 -> 128.55.12.167:8001 shellcode_server"
+    p.4: "nginx: connection to 78.205.235.65:80"
+- node_uuid: 6034BA72-39AE-11E8-BF66-D9AA8AFF4A69
+  index_id: 26281
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->200.36.109.214
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 200.36.109.214
+    Report:
+    p.4: "[eth0:802] 200.36.109.214:80 -> 128.55.12.167:8002 loaderDrakon.freebsd.x64"
+    p.4: "nginx: connection to 200.36.109.214:80"
+- node_uuid: D384652A-39AF-11E8-BF66-D9AA8AFF4A69
+  index_id: 26318
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->139.123.0.113
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 139.123.0.113
+    Report:
+    p.4: "[eth0:803] 139.123.0.113:80 -> 128.55.12.167:8003 drakon.freebsd.x64"
+    p.4: "F1>putfile ./deploy/archive/drakon.freebsd.x64_139.123.0.113 /tmp/vUgefal"
+- node_uuid: 323ED9A0-39B1-11E8-BF66-D9AA8AFF4A69
+  index_id: 26357
+  node_type: N
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->61.167.39.128
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: 61.167.39.128
+    Report:
+    p.3: "netcat address, 154.145.113.18:80. The second attempt worked with netcat address 61.167.39.128:80."
+    p.3: "11:42 nrtcp 61.167.39.128 80"
+- node_uuid: BA00F667-3DBB-11E8-B8CE-15D78AC88FB6
+  index_id: 132790
+  node_type: N
+  attacks: [Nginx_Backdoor_11]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->25.159.96.207
+  evidence: |
+    Nginx_Backdoor_11 (report §3.8)
+    Indicator: 25.159.96.207
+    Report:
+    p.17: "[eth0:920] 25.159.96.207:80 -> 128.55.12.167:8040 http post"
+    p.17: "exploit: connection on port 80 from 25.159.96.207"
+- node_uuid: BA012C50-3DBB-11E8-B8CE-15D78AC88FB6
+  index_id: 132791
+  node_type: N
+  attacks: [Nginx_Backdoor_11]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->76.56.184.25
+  evidence: |
+    Nginx_Backdoor_11 (report §3.8)
+    Indicator: 76.56.184.25
+    Report:
+    p.17: "[eth0:921] 76.56.184.25:80 -> 128.55.12.167:8041 shellcode_server"
+    p.17: "nginx: connection to 76.56.184.25"
+- node_uuid: BA2C1AFC-3DBB-11E8-B8CE-15D78AC88FB6
+  index_id: 132794
+  node_type: N
+  attacks: [Nginx_Backdoor_11]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->155.162.39.48
+  evidence: |
+    Nginx_Backdoor_11 (report §3.8)
+    Indicator: 155.162.39.48
+    Report:
+    p.17: "[eth0:922] 155.162.39.48:80 -> 128.55.12.167:8042 loaderDrakon"
+    p.17: "nginx: connection to 155.162.39.48:80"
+- node_uuid: 5EE4F8FC-3E7B-11E8-A5CB-3FA3753A265A
+  index_id: 140956
+  node_type: N
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->25.159.96.207
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 25.159.96.207
+    Report:
+    p.24: "* [eth0:920] 25.159.96.207:80 -> 128.55.12.167:8040 webserver"
+    p.25: "exploit: connection on port 80 from 25.159.96.207"
+- node_uuid: 5EE54774-3E7B-11E8-A5CB-3FA3753A265A
+  index_id: 140957
+  node_type: N
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->76.56.184.25
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 76.56.184.25
+    Report:
+    p.24: "* [eth0:921] 76.56.184.25:80 -> 128.55.12.167:8041 shellcode_server"
+    p.25: "nginx: connection to 76.56.184.25:80"
+- node_uuid: 5F12229C-3E7B-11E8-A5CB-3FA3753A265A
+  index_id: 140960
+  node_type: N
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->155.162.39.48
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 155.162.39.48
+    Report:
+    p.24: "* [eth0:922] 155.162.39.48:80 -> 128.55.12.167:8042 loaderDrakon"
+    p.25: "nginx: connection to 155.162.39.48:80"
+- node_uuid: 21A20E29-3E7E-11E8-A5CB-3FA3753A265A
+  index_id: 141147
+  node_type: N
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->53.158.101.118
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 53.158.101.118
+    Report:
+    p.24: "* [eth0:924] 53.158.101.118:80 -> 128.55.12.167:8044 drakon"
+    p.24: "F1>putfile ./deploy/archive/drakon.freebsd.x64_53.158.101.118 XIM"
+- node_uuid: 482AD2B6-3E7E-11E8-A5CB-3FA3753A265A
+  index_id: 141183
+  node_type: N
+  attacks: [Nginx_Backdoor_12, Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->53.158.101.118
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 53.158.101.118
+    Report:
+    p.24: "* [eth0:924] 53.158.101.118:80 -> 128.55.12.167:8044 drakon"
+    p.27: "09:10 putfile ./deploy/archive/drakon.freebsd.x64_53.158.101.118 pEja72mA"
+- node_uuid: 47EA0B5C-3E80-11E8-A5CB-3FA3753A265A
+  index_id: 141285
+  node_type: N
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->192.113.144.28
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: 192.113.144.28
+    Report:
+    p.24: "* [eth0:953] 192.113.144.28:80 -> 128.55.12.167:8063 micro 2 (sendmail)"
+    p.24: "F2>putfile ./deploy/archive/microapt.freebsd.x64_192.113.144.28 sendmail"
+- node_uuid: 937BA111-3F1B-11E8-A5CB-3FA3753A265A
+  index_id: 147459
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->25.159.96.207
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 25.159.96.207
+    Report:
+    p.27: "09:07 http post nc -s 25.159.96.207 128.55.12.73 80"
+    p.27: "[eth0:920] 25.159.96.207:80 -> 128.55.12.167:8040 webserver"
+- node_uuid: 937BE863-3F1B-11E8-A5CB-3FA3753A265A
+  index_id: 147460
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->76.56.184.25
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 76.56.184.25
+    Report:
+    p.27: "[eth0:921] 76.56.184.25:80 -> 128.55.12.167:8041 shellcode_server"
+- node_uuid: 93A2D6AC-3F1B-11E8-A5CB-3FA3753A265A
+  index_id: 147461
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->155.162.39.48
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 155.162.39.48
+    Report:
+    p.27: "[eth0:922] 155.162.39.48:80 -> 128.55.12.167:8042 loaderDrakon.freebsd.x64"
+    p.28: "nginx: connection to 155.162.39.48:80"
+- node_uuid: 4FB30E44-3F1C-11E8-A5CB-3FA3753A265A
+  index_id: 147515
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->53.158.101.118
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 53.158.101.118
+    Report:
+    p.27: "09:10 putfile ./deploy/archive/drakon.freebsd.x64_53.158.101.118 pEja72mA"
+    p.27: "[eth0:924] 53.158.101.118:80 -> 128.55.12.167:8044 drakon.freebsd.x64"
+- node_uuid: DEF1F812-3F1C-11E8-A5CB-3FA3753A265A
+  index_id: 147527
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->198.115.236.119
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 198.115.236.119
+    Report:
+    p.27: "09:11 putfile ./deploy/archive/libdrakon.freebsd.x64.so_198.115.236.119 eWq10bVcx"
+    p.27: "[eth0:923] 198.115.236.119:80 -> 128.55.12.167:8043 libdrakon.freebsd.x64"
+- node_uuid: 01121F6A-3F1D-11E8-A5CB-3FA3753A265A
+  index_id: 147535
+  node_type: N
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: 128.55.12.73->198.115.236.119
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: 198.115.236.119
+    Report:
+    p.27: "09:11 putfile ./deploy/archive/libdrakon.freebsd.x64.so_198.115.236.119 eWq10bVcx"
+    p.27: "[eth0:923] 198.115.236.119:80 -> 128.55.12.167:8043 libdrakon.freebsd.x64"
+- node_uuid: 674D8313-390A-11E8-BF66-D9AA8AFF4A69
+  index_id: 211776
+  node_type: P
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 1523028012096172059
+  compromise_time_iso: '2018-04-06T15:20:12.096172059Z'
+  content: nginx
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: nginx
+    Report:
+    p.4: "exploit: connection on port 80 from 81.49.200.166"
+    p.4: "nginx: connection to 78.205.235.65:80"
+- node_uuid: 2720E25F-39BE-11E8-B8CE-15D78AC88FB6
+  index_id: 276239
+  node_type: P
+  attacks: [Nginx_Backdoor_11]
+  compromise_time: 1523473712359835172
+  compromise_time_iso: '2018-04-11T19:08:32.359835172Z'
+  content: nginx
+  evidence: |
+    Nginx_Backdoor_11 (report §3.8)
+    Indicator: nginx
+    Report:
+    p.17: "exploit: connection on port 80 from 25.159.96.207"
+    p.17: "nginx: connection to 76.56.184.25"
+- node_uuid: 11C64B2C-3DC3-11E8-A5CA-3FA3753A265A
+  index_id: 337550
+  node_type: P
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 1523556022876190369
+  compromise_time_iso: '2018-04-12T18:00:22.876190369Z'
+  content: nginx
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: nginx
+    Report:
+    p.25: "exploit: connection on port 80 from 25.159.96.207"
+    p.25: "nginx: connection to 76.56.184.25:80"
+- node_uuid: 11C65665-3DC3-11E8-A5CA-3FA3753A265A
+  index_id: 356868
+  node_type: P
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 1523624830574650037
+  compromise_time_iso: '2018-04-13T13:07:10.574650037Z'
+  content: nginx
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: nginx
+    Report:
+    p.28: "exploit: connection on port 80 from 25.159.96.207"
+    p.28: "nginx: connection to 78.205.235.65:80"
+- node_uuid: F77E454D-CA07-6B5D-87CA-9EFDCD6BA3ED
+  index_id: 1219519
+  node_type: F
+  attacks: [Nginx_Backdoor_06]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/vUgefal
+  evidence: |
+    Nginx_Backdoor_06 (report §3.1)
+    Indicator: /tmp/vUgefal
+    Report:
+    p.4: "F1>putfile ./deploy/archive/drakon.freebsd.x64_139.123.0.113 /tmp/vUgefal"
+    p.4: "F1>elevate /tmp/vUgefal"
+- node_uuid: 5453C813-1A0E-4359-8E1A-41B40943CDC5
+  index_id: 2442623
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/tmux-1002
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/tmux-1002
+    Report:
+    p.24: "F1>elevate /tmp/tmux-1002 (failed)"
+- node_uuid: 74D78344-4A18-265B-984A-8D22BB26DDCF
+  index_id: 2444455
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/minions
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/minions
+    Report:
+    p.24: "F1>elevate /tmp/minions (failed)"
+- node_uuid: F993C224-C6AD-AB5C-ADC6-09316CABFFD8
+  index_id: 2445298
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/font
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/font
+    Report:
+    p.24: "F1>elevate /tmp/font"
+    p.24: "F1>elevate /tmp/font (failed)"
+- node_uuid: 5026C48F-56BA-3E5B-BA56-DD382B3EC82B
+  index_id: 2445651
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/XIM
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/XIM
+    Report:
+    p.24: "F1>elevate /tmp/XIM (failed)"
+    p.25: "F1>elevate /tmp/XIM"
+- node_uuid: E5F1BC5B-052D-3F5F-AD05-928A8F3FF746
+  index_id: 2446308
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /var/log/netlog
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /var/log/netlog
+    Report:
+    p.25: "F2>elevate /var/log/netlog (failed)"
+- node_uuid: CBBF8038-5237-8651-B752-A1C99186128A
+  index_id: 2446677
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /var/log/sendmail
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /var/log/sendmail
+    Report:
+    p.25: "F2>elevate /var/log/sendmail (failed)"
+- node_uuid: 4DA445A7-56DB-D353-9B56-AD9CD3D373D6
+  index_id: 2446982
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/main
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/main
+    Report:
+    p.25: "F2>elevate /tmp/main (failed)"
+- node_uuid: 84D440C2-4E50-4A5C-904E-C4772C4ACD5A
+  index_id: 2447478
+  node_type: F
+  attacks: [Nginx_Backdoor_12]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/test
+  evidence: |
+    Nginx_Backdoor_12 (report §3.13)
+    Indicator: /tmp/test
+    Report:
+    p.23: "execfile /tmp/test"
+    p.25: "F2>elevate /tmp/test (failed)"
+- node_uuid: E5A15412-68E0-FD54-A068-DD6114FD9040
+  index_id: 2609543
+  node_type: F
+  attacks: [Nginx_Backdoor_13]
+  compromise_time: 0
+  compromise_time_iso: null
+  content: /tmp/pEja72mA
+  evidence: |
+    Nginx_Backdoor_13 (report §3.14)
+    Indicator: /tmp/pEja72mA
+    Report:
+    p.28: "F1>elevate /tmp/pEja72mA"
